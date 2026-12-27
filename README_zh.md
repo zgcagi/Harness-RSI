@@ -41,6 +41,7 @@
 - **Recursive Self-Improvement in AI** `arXiv'26`：按更新过程的完整程度，组织从局部 self-refinement 到自主研究的方法。 [[paper]](https://arxiv.org/abs/2607.07663)
 - **Self-Improvements in Modern Agentic Systems** `arXiv'26`：在参数冻结的前提下区分模型与 scaffold 更新，讨论独立评测与组件对照。 [[paper]](https://arxiv.org/abs/2607.13104) [[list]](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents)
 - **Self-Evolving Coding Agents** `arXiv'26`：区分候选资格、runtime activation 与准入，并讨论共同预算下的组件对照。 [[paper]](https://arxiv.org/abs/2608.03392)
+- **Diving into Reliable Self-Evolving Agents: A Survey** `Preprints.org'26` — 区分对 harness 本身的修改和对其改进程序的修改，并说明如何分别检验两者的效果。 [[paper]](https://doi.org/10.20944/preprints202609.0913.v1)
 
 <a id="definition"></a>
 
