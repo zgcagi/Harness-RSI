@@ -210,6 +210,21 @@ window.CORPUS = {
    "verdict": ""
   },
   {
+   "name": "Diving into Reliable Self-Evolving Agents: A Survey",
+   "venue": "Preprints.org'26",
+   "desc": "distinguishes changes to a harness from changes to the procedure that revises it and explains how to evaluate each.",
+   "links": [
+    [
+     "paper",
+     "https://doi.org/10.20944/preprints202609.0913.v1"
+    ]
+   ],
+   "group": "surveys",
+   "sub": "",
+   "node": "",
+   "verdict": ""
+  },
+  {
    "name": "Speculations Concerning the First Ultraintelligent Machine",
    "venue": "Adv. Computers'65",
    "desc": "frames recursive improvement as a machine designing a better successor to itself.",

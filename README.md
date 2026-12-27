@@ -39,6 +39,7 @@ Companion materials for our survey of how execution experience becomes persisten
 - **Recursive Self-Improvement in AI** `arXiv'26` — from bounded self-refinement to autonomous research loops, organized by loop closure. [[paper]](https://arxiv.org/abs/2607.07663)
 - **Self-Improvements in Modern Agentic Systems** `arXiv'26` — separates model and scaffold updates under frozen parameters and discusses independent evaluation and component controls. [[paper]](https://arxiv.org/abs/2607.13104) [[list]](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents)
 - **Self-Evolving Coding Agents** `arXiv'26` — distinguishes proposal eligibility, runtime activation, and admission, and discusses component controls under a common budget. [[paper]](https://arxiv.org/abs/2608.03392)
+- **Diving into Reliable Self-Evolving Agents: A Survey** `Preprints.org'26` — distinguishes changes to a harness from changes to the procedure that revises it and explains how to evaluate each. [[paper]](https://doi.org/10.20944/preprints202609.0913.v1)
 
 <a id="definition"></a>
 
