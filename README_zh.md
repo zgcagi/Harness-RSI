@@ -128,6 +128,8 @@ Self-evolution 指持续更新 harness 状态的过程；self-improvement 指通
 
 ### 1.2 Memory 与可复用流程
 
+固定证据审计之外的补充阅读：[MixUA](https://arxiv.org/abs/2611.10439) 将相互独立的 user-agent 轨迹提炼为经验，并根据经验对谁有益、可以披露什么，将其归入 user-agent、user、agent 或全局作用域；基座模型保持固定，更新的只是分作用域的 memory。
+
 #### 经验提取
 
 *将执行轨迹提炼为后续运行可检索的知识。*

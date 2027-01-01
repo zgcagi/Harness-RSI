@@ -126,6 +126,8 @@ These methods revise instructions, memory, or coordination specifications read b
 
 ### 1.2 Memory & Reusable Procedures
 
+Additional reading outside the fixed evidence audit: [MixUA](https://arxiv.org/abs/2611.10439) distills independent user-agent trajectories into lessons and assigns each lesson to a user-agent, user, agent, or global scope, according to whom it benefits and what it may disclose. The base model stays fixed; only the scoped memory changes.
+
 #### Experience Mining
 
 *Distill execution trajectories into knowledge retrieved by later runs.*
